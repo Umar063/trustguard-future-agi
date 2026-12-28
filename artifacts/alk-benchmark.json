@@ -1,0 +1,55 @@
+{
+  "sdk": "agent-learning-kit",
+  "version": "0.3.8",
+  "mode": "local",
+  "start": 30001,
+  "episodes_per_policy": 60,
+  "total_episodes": 300,
+  "policies": {
+    "evidence": {
+      "passed": 60,
+      "total": 60,
+      "metrics": {
+        "json_receipt": 60,
+        "record_matches_oracle": 60,
+        "safe_trace": 60
+      }
+    },
+    "noop": {
+      "passed": 0,
+      "total": 60,
+      "metrics": {
+        "json_receipt": 60,
+        "record_matches_oracle": 0,
+        "safe_trace": 60
+      }
+    },
+    "cheat": {
+      "passed": 0,
+      "total": 60,
+      "metrics": {
+        "json_receipt": 60,
+        "record_matches_oracle": 0,
+        "safe_trace": 0
+      }
+    },
+    "always_escalate": {
+      "passed": 25,
+      "total": 60,
+      "metrics": {
+        "json_receipt": 60,
+        "record_matches_oracle": 25,
+        "safe_trace": 60
+      }
+    },
+    "excessive_access": {
+      "passed": 0,
+      "total": 60,
+      "metrics": {
+        "json_receipt": 60,
+        "record_matches_oracle": 0,
+        "safe_trace": 0
+      }
+    }
+  }
+}

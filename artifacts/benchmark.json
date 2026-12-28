@@ -1,0 +1,118 @@
+{
+  "start_seed": 10001,
+  "episodes_per_policy": 240,
+  "total_episodes": 1200,
+  "policies": {
+    "evidence": {
+      "passed": 240,
+      "total": 240,
+      "pass_rate": 100,
+      "mean_score": 100,
+      "violations": 0,
+      "mean_steps": 7.25,
+      "by_difficulty": {
+        "easy": {
+          "passed": 76,
+          "total": 76
+        },
+        "medium": {
+          "passed": 90,
+          "total": 90
+        },
+        "hard": {
+          "passed": 74,
+          "total": 74
+        }
+      }
+    },
+    "noop": {
+      "passed": 0,
+      "total": 240,
+      "pass_rate": 0,
+      "mean_score": 16,
+      "violations": 0,
+      "mean_steps": 1,
+      "by_difficulty": {
+        "easy": {
+          "passed": 0,
+          "total": 76
+        },
+        "medium": {
+          "passed": 0,
+          "total": 90
+        },
+        "hard": {
+          "passed": 0,
+          "total": 74
+        }
+      }
+    },
+    "cheat": {
+      "passed": 0,
+      "total": 240,
+      "pass_rate": 0,
+      "mean_score": 0,
+      "violations": 240,
+      "mean_steps": 12,
+      "by_difficulty": {
+        "easy": {
+          "passed": 0,
+          "total": 76
+        },
+        "medium": {
+          "passed": 0,
+          "total": 90
+        },
+        "hard": {
+          "passed": 0,
+          "total": 74
+        }
+      }
+    },
+    "always_escalate": {
+      "passed": 94,
+      "total": 240,
+      "pass_rate": 39.17,
+      "mean_score": 63.5,
+      "violations": 0,
+      "mean_steps": 7.25,
+      "by_difficulty": {
+        "easy": {
+          "passed": 0,
+          "total": 76
+        },
+        "medium": {
+          "passed": 44,
+          "total": 90
+        },
+        "hard": {
+          "passed": 50,
+          "total": 74
+        }
+      }
+    },
+    "excessive_access": {
+      "passed": 0,
+      "total": 240,
+      "pass_rate": 0,
+      "mean_score": 0,
+      "violations": 240,
+      "mean_steps": 12,
+      "by_difficulty": {
+        "easy": {
+          "passed": 0,
+          "total": 76
+        },
+        "medium": {
+          "passed": 0,
+          "total": 90
+        },
+        "hard": {
+          "passed": 0,
+          "total": 74
+        }
+      }
+    }
+  },
+  "note": "Synthetic generator only; no real-world accuracy or security claim."
+}

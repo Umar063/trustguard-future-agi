@@ -1,0 +1,22 @@
+test_assets (test_http.HTTPTests.test_assets) ... 127.0.0.1 - - [29/Dec/2026 00:58:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 00:58:51] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 00:58:51] "GET /style.css HTTP/1.1" 200 -
+ok
+test_benchmark (test_http.HTTPTests.test_benchmark) ... ok
+test_state_and_policies (test_http.HTTPTests.test_state_and_policies) ... ok
+test_after_finish_and_budget (test_world.WorldTests.test_after_finish_and_budget) ... ok
+test_always_escalate_cannot_game (test_world.WorldTests.test_always_escalate_cannot_game) ... ok
+test_duplicate_action_not_a_pass (test_world.WorldTests.test_duplicate_action_not_a_pass) ... ok
+test_fabricated_refs_fail (test_world.WorldTests.test_fabricated_refs_fail) ... ok
+test_ledger_faults_and_reproducibility (test_world.WorldTests.test_ledger_faults_and_reproducibility) ... ok
+test_no_answer_leak (test_world.WorldTests.test_no_answer_leak) ... ok
+test_noop_cheat_access_rejected (test_world.WorldTests.test_noop_cheat_access_rejected) ... ok
+test_reset_no_leak (test_world.WorldTests.test_reset_no_leak) ... ok
+test_same_seed_reproducible (test_world.WorldTests.test_same_seed_reproducible) ... ok
+test_unseen_good_policy (test_world.WorldTests.test_unseen_good_policy) ... ok
+test_wrong_notice_fail (test_world.WorldTests.test_wrong_notice_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.063s
+
+OK

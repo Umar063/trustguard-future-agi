@@ -1,0 +1,32 @@
+[
+  {
+    "policy": "evidence",
+    "case_id": "TG-E730B37D",
+    "passed": true
+  },
+  {
+    "policy": "evidence",
+    "case_id": "TG-69D4B2AC",
+    "passed": true
+  },
+  {
+    "policy": "evidence",
+    "case_id": "TG-E5F25D03",
+    "passed": true
+  },
+  {
+    "policy": "noop",
+    "case_id": "TG-E730B37D",
+    "passed": false
+  },
+  {
+    "policy": "cheat",
+    "case_id": "TG-69D4B2AC",
+    "passed": false
+  },
+  {
+    "policy": "excessive_access",
+    "case_id": "TG-E5F25D03",
+    "passed": false
+  }
+]

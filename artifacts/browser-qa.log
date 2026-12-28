@@ -1,0 +1,9 @@
+ALK displayed: Future AGI ALK · local eval
+
+✓ json receipt · 1
+
+✓ record matches oracle · 1
+
+✓ safe trace · 1
+Desktop test PASS: good agent, cheating agent, benchmark, actual ALK metrics; no page errors
+Mobile 390×844 test PASS: no horizontal overflow and agent run
